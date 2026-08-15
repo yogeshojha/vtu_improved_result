@@ -1,3 +1,5 @@
+
+
 ###vtu-result
 
 A  Python script to export results of all students from [results.vtu.ac.in](http://results.vtu.ac.in) to Excel file format.
@@ -31,7 +33,7 @@ Run the app.py . It will then ask you to enter the usn number
 
 ![alt 1](screenshots/1.png?raw=True)
 
-Enter the final USN
+Enter the last 3 digits of the final USN
 
 ![alt 2](screenshots/2.png?raw=True)
 
